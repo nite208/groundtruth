@@ -4,3 +4,7 @@ __pycache__/
 .env
 evals/results/*.json
 !evals/results/.gitkeep
+
+data/raw/
+data/model/
+data/cap/
